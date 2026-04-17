@@ -1,0 +1,7 @@
+Watching for file changes with StatReloader
+[17/Apr/2026 12:12:32] "GET /login/ HTTP/1.1" 200 1171
+[17/Apr/2026 12:12:32] "GET /static/css/login.css HTTP/1.1" 200 1564
+[17/Apr/2026 12:12:35] "POST /login/ HTTP/1.1" 302 0
+[17/Apr/2026 12:12:35] "GET /menu/ HTTP/1.1" 200 11061
+[17/Apr/2026 12:12:35] "GET /static/js/menu.js HTTP/1.1" 200 2308
+[17/Apr/2026 12:12:35] "GET /static/css/menu.css HTTP/1.1" 200 4284

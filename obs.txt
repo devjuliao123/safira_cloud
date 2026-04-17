@@ -1,0 +1,11 @@
+Rode o seguinte comando para rodar o sistema:
+python manage.py runserver
+
+USUARIO             SENHA   
+admin_safira       safiradmin
+ 
+
+ Rodar: python manage.py runserver
+
+
+ Rodar localhost: http://127.0.0.1:8000/login
